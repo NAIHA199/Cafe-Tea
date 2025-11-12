@@ -1,0 +1,52 @@
+/*
+  style.css
+  Các kiểu (styles) tùy chỉnh bổ sung cho Tailwind CSS.
+  Các animation và hiệu ứng cuộn được định nghĩa tại đây.
+*/
+
+/* Định nghĩa các animation tùy chỉnh */
+/* (Tên của chúng đã được khai báo trong tailwind.config) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(30px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateY(0); 
+    opacity: 1; 
+  }
+}
+
+/* Lớp cơ sở cho các hiệu ứng cuộn.
+  JavaScript sẽ thêm lớp 'animated' khi 
+  phần tử xuất hiện trong khung nhìn.
+*/
+.scroll-animation {
+  opacity: 0; /* Ẩn đi ban đầu */
+}
+
+.scroll-animation.animated {
+  /* Sử dụng animation 'slideUp' đã định nghĩa.
+    'forwards' giữ trạng thái cuối cùng của animation.
+  */
+  animation: slideUp 0.6s ease-out forwards;
+}
+
+/* ===============================================
+  == PHẦN CẬP NHẬT ĐỂ SỬA LỖI INLINE STYLES ==
+  ===============================================
+  Các lớp này dùng để thay thế cho style="animation-delay: ..."
+  trong file index.html
+*/
+.delay-200ms {
+  animation-delay: 0.2s;
+}
+
+.delay-400ms {
+  animation-delay: 0.4s;
+}

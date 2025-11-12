@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Trà Phúc - Trà xanh & cà phê nguyên chất từ Tây Nguyên. Chất lượng cao cấp, giao hàng toàn quốc."/>
+  <title>Trà Phúc - Trà Xanh & Cà Phê Nguyên Chất</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            primary: '#1a3a2a',
+            accent: '#d4a574',
+            light: '#f9f5f0',
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.8s ease-out forwards',
+            'slide-up': 'slideUp 0.6s ease-out forwards',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-light text-primary font-sans">
+
+  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm z-50 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center">
+          <span class="text-2xl font-display text-primary">C&T</span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+          <a href="#home" class="text-primary hover:text-accent transition">Trang chủ</a>
+          <a href="#features" class="text-primary hover:text-accent transition">Cam kết</a>
+          <a href="#products" class="text-primary hover:text-accent transition">Sản phẩm</a>
+          <a href="#testimonials" class="text-primary hover:text-accent transition">Đánh giá</a>
+          <a href="#about" class="text-primary hover:text-accent transition">Giới thiệu</a>
+          <a href="#blog" class="text-primary hover:text-accent transition">Blog</a>
+          <a href="#contact" class="text-primary hover:text-accent transition">Liên hệ</a>
+        </div>
+        <div class="md:hidden">
+          <button type="button" class="mobile-menu-btn" aria-label="Mở menu điều hướng">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-menu hidden md:hidden bg-white border-t">
+      <div class="px-2 pt-2 pb-3 space-y-1">
+        <a href="#home" class="block px-3 py-2 text-primary hover:text-accent">Trang chủ</a>
+        <a href="#features" class="block px-3 py-2 text-primary hover:text-accent">Cam kết</a>
+        <a href="#products" class="block px-3 py-2 text-primary hover:text-accent">Sản phẩm</a>
+        <a href="#testimonials" class="block px-3 py-2 text-primary hover:text-accent">Đánh giá</a>
+        <a href="#about" class="block px-3 py-2 text-primary hover:text-accent">Giới thiệu</a>
+        <a href="#blog" class="block px-3 py-2 text-primary hover:text-accent">Blog</a>
+        <a href="#contact" class="block px-3 py-2 text-primary hover:text-accent">Liên hệ</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="Ảnh Bìa.jpg" alt="Cafe & Tea" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70"></div>
+    </div>
+    <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+      <h1 class="text-5xl md:text-7xl font-display mb-4 animate-fade-in">CAFE & TEA</h1>
+      <p class="text-xl md:text-2xl mb-8 opacity-90">Hương vị từ những cánh trà & hạt cà phê tinh túy nhất</p>
+      <a href="#products" class="inline-block bg-accent text-primary px-8 py-4 rounded-full font-semibold hover:bg-amber-400 transition transform hover:scale-105">
+        Khám Phá Ngay
+      </a>
+    </div>
+  </section>
+
+  <section id="features" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div class="scroll-animation p-6">
+          <svg class="w-16 h-16 mx-auto mb-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <h3 class="text-2xl font-display text-primary mb-2">Chất Lượng Thượng Hạng</h3>
+          <p class="text-gray-600">Tuyển chọn thủ công từ 100% nguyên liệu hữu cơ tinh khiết nhất.</p>
+        </div>
+        <div class="scroll-animation p-6 delay-200ms">
+          <svg class="w-16 h-16 mx-auto mb-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <h3 class="text-2xl font-display text-primary mb-2">Từ Nông Trại Tây Nguyên</h3>
+          <p class="text-gray-600">Sản phẩm được thu hoạch và rang xay trực tiếp tại Buôn Ma Thuột.</p>
+        </div>
+        <div class="scroll-animation p-6 delay-400ms">
+          <svg class="w-16 h-16 mx-auto mb-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H7a3 3 0 00-3 3v8a3 3 0 003 3z" />
+          </svg>
+          <h3 class="text-2xl font-display text-primary mb-2">Giao Hàng Toàn Quốc</h3>
+          <p class="text-gray-600">Miễn phí vận chuyển cho đơn hàng từ 500.000đ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="py-20 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 scroll-animation">
+        <h2 class="text-4xl md:text-5xl font-display text-primary mb-4">Sản Phẩm Nổi Bật</h2>
+        <p class="text-lg text-gray-600">Chất lượng cao cấp – Từ nông trại đến tay bạn</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="scroll-animation bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+          <img src="Trà xanh.jpg" alt="Trà xanh" class="w-full h-64 object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-display text-primary mb-2">Trà Thái Nguyên-Đệ Nhất Danh Trà</h3>
+            <p class="text-gray-600 mb-4 h-16">Trà có vị chát dịu ban đầu, sau đó là hậu vị ngọt sâu, đọng lại lâu trong cổ họng.</p>
+            <div class="flex justify-between items-center mb-5">
+              <span class="text-2xl font-bold text-accent">250.000đ</span>
+              <span class="text-sm text-gray-500">/ 500g</span>
+            </div>
+            <a href="#" class="block w-full text-center bg-primary text-white py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+              Xem Chi Tiết
+            </a>
+          </div>
+        </div>
+        <div class="scroll-animation bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+          <img src="Cafe Robusta.png" alt="Cà phê" class="w-full h-64 object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-display text-primary mb-2">Cà Phê Robusta</h3>
+            <p class="text-gray-600 mb-4 h-16">Cafe có vị đắng đậm, mạnh mẽ, không chua, thường mang hương vị của đất.</p>
+            <div class="flex justify-between items-center mb-5">
+              <span class="text-2xl font-bold text-accent">320.000đ</span>
+              <span class="text-sm text-gray-500">/ 1kg</span>
+            </div>
+            <a href="#" class="block w-full text-center bg-primary text-white py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+              Thêm Vào Giỏ
+            </a>
+          </div>
+        </div>
+        <div class="scroll-animation bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+          <img src="Cafe chồn.jpg" alt="Trà sữa" class="w-full h-64 object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-display text-primary mb-2">Cà Phê Chồn</h3>
+            <p class="text-gray-600 mb-4 h-16">Giống như Kopi Luwak của Indonesia, đây là một loại cà phê "xa xỉ" và đặc biệt.</p>
+            <div class="flex justify-between items-center mb-5">
+              <span class="text-2xl font-bold text-accent">180.000đ</span>
+              <span class="text-sm text-gray-500">/ bộ</span>
+            </div>
+            <a href="#" class="block w-full text-center bg-primary text-white py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+              Thêm Vào Giỏ
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 scroll-animation">
+        <h2 class="text-4xl md:text-5xl font-display text-primary mb-4">Khách Hàng Nói Gì</h2>
+        <p class="text-lg text-gray-600">Sự hài lòng của bạn là động lực của chúng tôi</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="scroll-animation bg-light p-8 rounded-2xl shadow-lg">
+          <p class="text-gray-700 text-lg italic mb-6">"Trà xanh ở đây rất thơm, không bị chát. Uống xong vẫn còn vị ngọt hậu. Sẽ ủng hộ dài dài!"</p>
+          <div class="flex items-center">
+            <img class="w-12 h-12 rounded-full mr-4" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Avatar">
+            <div>
+              <p class="font-semibold text-primary">Anh Trần Văn Nam</p>
+              <p class="text-sm text-gray-500">TP. Hồ Chí Minh</p>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-animation bg-light p-8 rounded-2xl shadow-lg delay-200ms">
+          <p class="text-gray-700 text-lg italic mb-6">"Cà phê Robusta đúng vị tôi tìm kiếm. Rất đậm đà, thơm nồng. Giao hàng nhanh và đóng gói cẩn thận."</p>
+          <div class="flex items-center">
+            <img class="w-12 h-12 rounded-full mr-4" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Avatar">
+            <div>
+              <p class="font-semibold text-primary">Chị Nguyễn Thu Hằng</p>
+              <p class="text-sm text-gray-500">Hà Nội</p>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-animation bg-light p-8 rounded-2xl shadow-lg delay-400ms">
+          <p class="text-gray-700 text-lg italic mb-6">"Chất lượng của cafe chồn rất ngon và thơm. Cả nhà tôi ai cũng thích."</p>
+          <div class="flex items-center">
+            <img class="w-12 h-12 rounded-full mr-4" src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" alt="Avatar">
+            <div>
+              <p class="font-semibold text-primary">Anh Lê Minh Tuấn</p>
+              <p class="text-sm text-gray-500">Đà Nẵng</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-20 bg-gradient-to-b from-light to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="scroll-animation">
+          <img src="doi-che-tan-cuong-32.jpg" alt="Nông trại" class="rounded-2xl shadow-xl">
+        </div>
+        <div class="scroll-animation">
+          <h2 class="text-4xl font-display text-primary mb-6">Hành Trình Từ Nông Trại</h2>
+          <p class="text-lg text-gray-700 mb-4">
+            <strong>Trà Phúc</strong> được thành lập năm 2018 với sứ mệnh mang đến những sản phẩm trà và cà phê sạch, 
+            chất lượng cao nhất từ Tây Nguyên đến mọi gia đình Việt.
+          </p>
+          <p class="text-lg text-gray-700 mb-6">
+            Tất cả nguyên liệu đều được chọn lọc thủ công, không hóa chất, không pha tạp. 
+            Chúng tôi kiểm soát từ khâu trồng trọt, thu hoạch đến đóng gói.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-center text-lg"><span class="text-accent mr-3">✓</span> 100% hữu cơ & nguyên chất</li>
+            <li class="flex items-center text-lg"><span class="text-accent mr-3">✓</span> Giao hàng toàn quốc</li>
+            <li class="flex items-center text-lg"><span class="text-accent mr-3">✓</span> Đổi trả 1:1 nếu có lỗi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 scroll-animation">
+        <h2 class="text-4xl md:text-5xl font-display text-primary mb-4">Tin Tức & Câu Chuyện</h2>
+        <p class="text-lg text-gray-600">Khám phá thêm về thế giới trà và cà phê</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="scroll-animation bg-light rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+          <img src="phan-biet-ca-phe-nguyen-chat-ca-phe-tron2.webp" alt="Blog 1" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <span class="text-sm text-accent font-semibold">CÀ PHÊ</span>
+            <h3 class="text-xl font-display text-primary my-2">5 Cách nhận biết cà phê nguyên chất</h3>
+            <p class="text-gray-600 mb-4 text-sm">Tìm hiểu cách phân biệt cà phê thật và cà phê pha tạp để bảo vệ sức khỏe...</p>
+            <a href="https://longbinhplaza.vn/cach-phan-biet-ca-phe-nguyen-chat-va-ca-phe-tap-chat/" class="font-semibold text-primary hover:text-accent transition">Đọc thêm &rarr;</a>
+          </div>
+        </div>
+        <div class="scroll-animation bg-light rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 delay-200ms">
+          <img src="Trà Sen.jpg" alt="Blog 2" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <span class="text-sm text-accent font-semibold">TRÀ</span>
+            <h3 class="text-xl font-display text-primary my-2">Nghệ thuật ướp trà sen Tây Hồ</h3>
+            <p class="text-gray-600 mb-4 text-sm">Câu chuyện đằng sau những búp trà sen thượng hạng, một thức uống tinh tế...</p>
+            <a href="#" class="font-semibold text-primary hover:text-accent transition">Đọc thêm &rarr;</a>
+          </div>
+        </div>
+        <div class="scroll-animation bg-light rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 delay-400ms">
+          <img src="Hữu cơ.jpg" alt="Blog 3" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <span class="text-sm text-accent font-semibold">CÂU CHUYỆN</span>
+            <h3 class="text-xl font-display text-primary my-2">Hành trình từ nông trại hữu cơ</h3>
+            <p class="text-gray-600 mb-4 text-sm">Gặp gỡ những người nông dân đã dành cả đời mình để trồng nên những...</p>
+            <a href="#" class="font-semibold text-primary hover:text-accent transition">Đọc thêm &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-4xl font-display mb-8">Liên Hệ Với Chúng Tôi</h2>
+      <div class="grid md:grid-cols-3 gap-8 max-w-3xl mx-auto">
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Địa chỉ</h3>
+          <p class="opacity-80">123 Đường Lê Lợi, TP. Buôn Ma Thuột, Đắk Lắk</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Hotline</h3>
+          <p class="text-accent text-2xl font-bold">0909 123 456</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Email</h3>
+          <p class="opacity-80">contact@traphuc.vn</p>
+        </div>
+      </div>
+      <div class="mt-12">
+        <a href="https://m.me/traphuc" class="inline-block bg-accent text-primary px-8 py-3 rounded-full font-semibold hover:bg-amber-400 transition transform hover:scale-105">
+          Nhắn tin ngay
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p>&copy; 2025 Trà Phúc. Tất cả quyền được bảo lưu.</p>
+      <p class="text-sm mt-2 opacity-70">Thiết kế bởi <a href="#" class="text-accent hover:underline">YourBrand</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
